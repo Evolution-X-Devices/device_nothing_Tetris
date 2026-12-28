@@ -1,0 +1,54 @@
+[
+  {
+    "type": "kernel",
+    "version": "6.1"
+  },
+  {
+    "remote": "github",
+    "repository": "S-O-D-A/proprietary_vendor_nothing_Tetris",
+    "target_path": "vendor/nothing/Tetris",
+    "branch": "cnb"
+  },
+  {
+    "remote": "github",
+    "repository": "lufrz/android_kernel_6.1_nothing_mt6878",
+    "target_path": "kernel/platform/kernel-6.1/vendor/nothing/mt6878",
+    "branch": "lineage-24.0-tetris"
+  },
+  {
+    "remote": "github",
+    "repository": "lufrz/android_kernel_device_modules_6.1_nothing_mt6878",
+    "target_path": "kernel/platform/kernel-6.1/vendor/nothing/mt6878-device-modules",
+    "branch": "lineage-24.0-tetris"
+  },
+  {
+    "remote": "github",
+    "repository": "lufrz/android_kernel_modules_nothing_mt6878",
+    "target_path": "kernel/platform/kernel-6.1/vendor/nothing/mt6878-modules",
+    "branch": "lineage-24.0-tetris"
+  },
+  {
+    "remote": "github",
+    "repository": "LineageOS/android_hardware_mediatek",
+    "target_path": "hardware/mediatek",
+    "branch": "lineage-24.0"
+  },
+  {
+    "remote": "github",
+    "repository": "LineageOS/android_device_mediatek_sepolicy_vndr",
+    "target_path": "device/mediatek/sepolicy_vndr",
+    "branch": "lineage-24.0"
+  },
+  {
+    "remote": "github",
+    "repository": "lufrz/hardware_dolby",
+    "target_path": "hardware/dolby",
+    "branch": "lineage-24.0-tetris"
+  },
+  {
+    "remote": "github",
+    "repository": "oss-dash/android_packages_apps_LunarisDolby",
+    "target_path": "packages/apps/LunarisDolby",
+    "branch": "lineage-24.0"
+  }
+]
